@@ -100,7 +100,7 @@ theme: hexo-theme-next-master
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
-# deploy:
-#   type: git
-#   repo: https://github.com/sparkrunner/sparkrunner.github.io.git
-#   branch: main
+deploy:
+  type: git
+  repo: https://github.com/sparkrunner/sparkrunner.github.io.git
+  branch: main
