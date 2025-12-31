@@ -37,14 +37,3 @@ $ hexo deploy
 ```
 
 More info: [Deployment](https://hexo.io/docs/one-command-deployment.html)
-
-
-# 大标题
-
-## 中标题
-
-### 小标题
-
-**这个是加粗**
-
-***加粗斜体***
