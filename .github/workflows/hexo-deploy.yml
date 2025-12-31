@@ -1,0 +1,35 @@
+name: Hexo Deploy
+
+# 触发条件：向main分支推送代码时，自动执行部署
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 拉取博客源码
+        uses: actions/checkout@v4
+        with:
+          submodules: true
+          fetch-depth: 0
+
+      - name: 安装Node.js环境
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: 安装依赖并生成静态文件
+        run: |
+          npm install
+          npm install hexo-deployer-git --save
+          hexo clean && hexo generate
+
+      - name: 自动部署到GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
