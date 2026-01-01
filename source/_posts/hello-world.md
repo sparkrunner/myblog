@@ -1,7 +1,7 @@
 ---
 title: Hello World
 date: 2025-12-30 19:30:00
-categorys: 褪魅集
+category: 褪魅集
 archive: 褪魅集
 tags: 褪魅集
 ---
