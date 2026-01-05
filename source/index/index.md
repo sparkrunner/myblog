@@ -1,5 +1,5 @@
 ---
-title: 首页
+title: home
 date: 2026-01-05
 layout: home
 ---
