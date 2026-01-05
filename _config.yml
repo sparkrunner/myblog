@@ -5,7 +5,7 @@
 # Site
 title: "psuyuvo的明信片"
 subtitle: '咕咕咕'
-description: ':wq!'
+description: ''
 keywords: 
 author: psuyuvo
 language: zh-CN
@@ -60,7 +60,7 @@ prismjs:
 # per_page: Posts displayed per page. (0 = disable pagination)
 # order_by: Posts order. (Order by date descending by default)
 index_generator:
-  path: 'source/index/index.md'
+  path: ''
   per_page: 10
   order_by: -date
 
